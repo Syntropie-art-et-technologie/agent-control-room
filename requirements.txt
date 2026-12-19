@@ -1,0 +1,3 @@
+# Optionnel : uniquement pour l'API HTTP (api.py). Le cœur n'a aucune dépendance.
+fastapi>=0.110
+uvicorn>=0.29
